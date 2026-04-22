@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Поддержка — Грамотей</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#2D6A4F;--p2:#52B788;--bg:#F7F5F0;--surf:#FFFFFF;--text:#1A1A2E;--muted:#5C5751;--bdr:#E0DDD6;--card:#FFFFFF}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Outfit',sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+a{color:var(--p);text-decoration:underline;text-underline-offset:3px}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(247,245,240,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--bdr);padding:0 5vw;display:flex;align-items:center;gap:16px;height:64px}
+.nav-logo{font-weight:800;font-size:17px;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
+.logo-box{width:30px;height:30px;background:linear-gradient(135deg,var(--p),var(--p2));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px}
+.back{font-size:13px;color:var(--muted);text-decoration:none;margin-left:auto}
+.back:hover{color:var(--text)}
+.page{max-width:720px;margin:0 auto;padding:100px 24px 80px}
+.page-title{font-size:clamp(26px,4vw,40px);font-weight:900;letter-spacing:-.02em;margin-bottom:6px}
+.page-meta{font-size:13px;color:var(--muted);margin-bottom:36px}
+.cards{display:flex;flex-direction:column;gap:11px;margin-bottom:36px}
+.card{background:var(--card);border:1px solid var(--bdr);border-radius:13px;padding:20px 22px}
+.card-icon{font-size:22px;margin-bottom:9px}
+.card h3{font-size:15.5px;font-weight:700;margin-bottom:5px}
+.card p{font-size:13.5px;color:var(--muted);line-height:1.65;margin-bottom:11px}
+.card a.btn{display:inline-block;background:var(--p);color:#fff;padding:8px 18px;border-radius:8px;font-size:13px;font-weight:700;text-decoration:none;transition:.15s}
+.card a.btn:hover{opacity:.88}
+h2{font-size:18px;font-weight:700;margin:32px 0 14px}
+.faq-list{display:flex;flex-direction:column;gap:4px}
+.faq-item{background:var(--card);border:1px solid var(--bdr);border-radius:11px;overflow:hidden}
+.faq-q{padding:15px 19px;font-size:14px;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none}
+.faq-q:hover{background:rgba(128,128,128,.05)}
+.faq-arrow{color:var(--p);font-size:16px;transition:transform .25s;flex-shrink:0}
+.faq-item.open .faq-arrow{transform:rotate(180deg)}
+.faq-a{padding:0 19px;font-size:13.5px;line-height:1.75;color:var(--muted);max-height:0;overflow:hidden;transition:max-height .35s ease,padding .2s}
+.faq-item.open .faq-a{max-height:300px;padding:0 19px 15px}
+footer{border-top:1px solid var(--bdr);padding:26px 24px;text-align:center;font-size:12.5px;color:var(--muted);max-width:720px;margin:0 auto}
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html"><div class="logo-box">✍️</div>Грамотей</a>
+  <a class="back" href="index.html">← На главную</a>
+</nav>
+<div class="page">
+  <div class="page-title">Поддержка</div>
+  <div class="page-meta">Отвечаем в течение 24 часов в рабочие дни.</div>
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">📧</div>
+      <h3>Email-поддержка</h3>
+      <p>Технические вопросы, проблемы с подпиской, предложения по улучшению.</p>
+      <a href="mailto:osumidohiz335@gmail.com" class="btn">Написать письмо</a>
+    </div>
+    
+  <h2>Частые вопросы</h2>
+  <div class="faq-list"><div class="faq-item">
+      <div class="faq-q">Кнопка проверки не появляется<span class="faq-arrow">▼</span></div>
+      <div class="faq-a">Убедитесь, что опция «Плавающая кнопка» включена в настройках расширения. На некоторых сайтах с жёстким CSP кнопка может не отображаться.</div>
+    </div>
+<div class="faq-item">
+      <div class="faq-q">AI-перефразирование не работает<span class="faq-arrow">▼</span></div>
+      <div class="faq-a">Необходим API-ключ OpenAI. Добавьте его во вкладке «API» расширения. Ключ получают на platform.openai.com.</div>
+    </div>
+<div class="faq-item">
+      <div class="faq-q">Слово помечается как ошибка, но оно правильное<span class="faq-arrow">▼</span></div>
+      <div class="faq-a">Добавьте слово в пользовательский словарь: правый клик на слове → «Добавить в словарь».</div>
+    </div>
+<div class="faq-item">
+      <div class="faq-q">Как проверить весь текст документа?<span class="faq-arrow">▼</span></div>
+      <div class="faq-a">Выделите весь текст (Ctrl+A), нажмите правую кнопку мыши → «Грамотей: проверить выделенный текст».</div>
+    </div></div>
+</div>
+<footer>© 2025 Грамотей &nbsp;·&nbsp; <a href="privacy.html" style="color:inherit">Политика конфиденциальности</a></footer>
+<script>
+document.querySelectorAll('.faq-item').forEach(item=>{
+  item.querySelector('.faq-q').addEventListener('click',()=>{
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!open)item.classList.add('open');
+  });
+});
+</script>
+</body>
+</html>
